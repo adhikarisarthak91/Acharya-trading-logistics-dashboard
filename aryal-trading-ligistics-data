@@ -1,0 +1,9 @@
+Shipment Date,Service Category,Service Type,Region,Shipment Volume,Transportation Cost
+2023-01-05,Freight,Standard Freight,North,150,1200
+2023-01-07,Express,Express Air,East,80,1800
+2023-01-10,Warehousing,Cold Storage,South,200,2200
+2023-01-15,Last Mile,Local Delivery,West,120,900
+2023-01-20,Freight,Standard Freight,North,170,1300
+2023-02-03,Express,Express Air,East,90,2000
+2023-02-10,Warehousing,Cold Storage,South,210,2300
+2023-02-15,Last Mile,Local Delivery,West,130,1000
